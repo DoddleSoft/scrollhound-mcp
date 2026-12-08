@@ -2,13 +2,13 @@
 name: scrollhound-linkedin-teardown
 description: "LinkedIn teardown: a company's or creator's recent LinkedIn posts ranked by likes and comments, what the best ones have in common, and the ads the company runs in LinkedIn's Ad Library. Use when the user asks what a competitor posts on LinkedIn, which LinkedIn posts land, B2B content benchmarks, or what ads a company is running on LinkedIn. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # LinkedIn teardown
 
 See what a company or creator posts on LinkedIn, which posts actually land, and (for companies)
-what they're paying to promote. Good for B2B competitor research and client benchmarks.
+what they're paying to promote. Good for B2B competitor research and benchmarks.
 
 Use the **Scrollhound connector** tools when they're available (Claude, ChatGPT, Cursor and
 other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both.
@@ -47,7 +47,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

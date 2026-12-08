@@ -2,7 +2,7 @@
 name: scrollhound-outlier-hunt
 description: "Outlier hunt: find the videos that got far more views than their own channel usually does, across several YouTube, TikTok or Instagram accounts, with each video's multiple of the channel median, the outliers' opening lines from their transcripts, and what they share. Use when the user asks for outliers, breakout or viral videos in a niche, what's working for competitors or creators, video ideas to remix, or which hooks and topics beat a channel's average. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Outlier hunt: videos that beat their own channel
@@ -57,7 +57,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 - **Say what you read.** End with how many accounts, videos and transcripts you read, and the date
   range.
 - **Never invent.** No made-up views, multiples or quotes. If a transcript isn't available, say so.
-- **Stay in scope.** Each read uses the user's Scrollhound credits: 30 videos per account and
+- **Stay in scope.** Every request counts against the user's Scrollhound reads: 30 videos per account and
   transcripts for the outliers only, unless the user asks for more.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone.
 

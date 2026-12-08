@@ -2,7 +2,7 @@
 name: scrollhound-ad-swipe-file
 description: "Ad swipe file: competitors' longest-running ads across the Meta (Facebook and Instagram), TikTok, Google and LinkedIn ad libraries, sorted by how long each has run, with the copy quoted, the landing page and links. Use when the user wants a swipe file, winning ads, ads that work, the ads a competitor keeps running, ad inspiration backed by evidence, or to know which competitor messages are proven and which are new tests. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Ad swipe file: competitors' longest-running ads
@@ -56,7 +56,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

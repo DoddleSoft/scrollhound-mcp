@@ -2,7 +2,7 @@
 name: scrollhound-messages-review
 description: "Monthly messages review: this month's objections, repeated questions and trending angles for a brand and its competitors from Reddit and video comments, what their ads say now, better-faster-cheaper, gaps no ad answers, and where to release each message (article, plain-text email, Reddit or YouTube answer, landing page). Use when the user plans next month's marketing messages, wants new angles, a messaging review, objections to answer, or a monthly marketing meeting prepared. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Monthly messages review
@@ -17,7 +17,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 
 ## What you need
 
-- **The brand** (the user's or their client's).
+- **The brand** (the user's, or one they work for).
 - **Two or three competitors.**
 - **The category**, in buyers' words ("social media scheduler").
 
@@ -59,7 +59,7 @@ Each point with its count and two exact quotes with links:
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

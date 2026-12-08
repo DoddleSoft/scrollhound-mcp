@@ -2,7 +2,7 @@
 name: scrollhound-comment-mining
 description: "Mine a comment section for content: the questions people ask, objections, praise and exact phrases worth reusing, from the comments under a YouTube video, TikTok, Instagram Reel, Reddit thread or X post. Use when the user shares a post or video and wants content ideas, FAQ topics, hooks, objections or audience language from its comments. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Mine the comments
@@ -54,7 +54,7 @@ Close with what you read (for example "top 100 of 2,300 comments on one YouTube 
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

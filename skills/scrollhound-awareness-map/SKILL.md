@@ -2,7 +2,7 @@
 name: scrollhound-awareness-map
 description: "Awareness map: sort a market's current competitor ads into the five stages of awareness (unaware, problem aware, solution aware, product aware, most aware), count them, add what buyers say on Reddit, and say which stage is crowded, which is open and what to write for the open one. Use when the user asks about awareness levels, market sophistication, which angle competitors are missing, or where a market's ads are crowded. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Awareness map: which stage your market's ads are fighting over
@@ -57,7 +57,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 - **Say what you read.** End with how many ads per competitor (read against held), and how many
   threads and comments.
 - **Never invent.** No made-up ads, counts or quotes.
-- **Stay in scope.** Each read uses the user's Scrollhound credits: one page of ads per competitor
+- **Stay in scope.** Every request counts against the user's Scrollhound reads: one page of ads per competitor
   and two or three threads, unless the user asks for more.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone.
 

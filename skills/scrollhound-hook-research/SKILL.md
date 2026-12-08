@@ -2,7 +2,7 @@
 name: scrollhound-hook-research
 description: "Hook research: collect a creator's best-performing opening lines on X or YouTube, group them by hook type and explain what each promises. Use when the user wants hook examples, wants to write better first lines, or asks which openings work for a creator or niche. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Hook research
@@ -45,7 +45,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

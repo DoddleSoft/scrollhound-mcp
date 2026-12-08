@@ -2,7 +2,7 @@
 name: scrollhound-weekly-brief
 description: "Weekly niche brief: what a niche talked about in the past 7 days on Reddit, X and YouTube, with the top threads, posts and videos and a link on every point. Use when the user asks what's happening in their niche, for a weekly or Monday briefing, trend or topic ideas for the week, or to set up a recurring research task. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Weekly niche brief
@@ -51,7 +51,7 @@ AI app.
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

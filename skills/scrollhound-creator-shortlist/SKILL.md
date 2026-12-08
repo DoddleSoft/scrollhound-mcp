@@ -1,8 +1,8 @@
 ---
 name: scrollhound-creator-shortlist
-description: "Creator shortlist: find creators in a niche on TikTok or Instagram by account search and video search, then compare their followers, median views of recent posts, how often they post about the niche and visible sponsors, optionally with TikTok followers by country (26 credits per creator). Use when the user wants influencers or creators to work with, influencer vetting, a creator list for a campaign, or to check whether a creator's audience is in their market. Uses Scrollhound."
+description: "Creator shortlist: find creators in a niche on TikTok or Instagram by account search and video search, then compare their followers, median views of recent posts, how often they post about the niche and visible sponsors, optionally with TikTok followers by country (26 reads per creator). Use when the user wants influencers or creators to work with, influencer vetting, a creator list for a campaign, or to check whether a creator's audience is in their market. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Creator shortlist
@@ -19,7 +19,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 - **The niche**, in the words creators use.
 - **The platform**: TikTok (default) or Instagram.
 - **A market**, only if the audience's country matters; that adds TikTok followers by country,
-  which **costs 26 credits per creator**. Ask before running it on more than three creators.
+  which **costs 26 reads per creator**. Ask before running it on more than three creators.
 
 ## Steps
 
@@ -37,7 +37,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
      `scrollhound ig user <@handle>`, `scrollhound ig posts <@handle> --limit 12`.
    Skip pinned posts at the top of the profile (often old) when working out the median.
 3. **Optional, TikTok only**: followers by country for the top 3. Connector `tiktok_get_user`
-   with `audience: true` · CLI `scrollhound tiktok user <@handle> --audience` (26 credits each).
+   with `audience: true` · CLI `scrollhound tiktok user <@handle> --audience` (26 reads each).
 
 ## What to deliver
 
@@ -57,7 +57,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

@@ -1,14 +1,14 @@
 ---
 name: scrollhound-voice-of-customer
-description: "Voice-of-customer research from Reddit: find the pains, frustrations and wants people describe about a problem, product or category, in their own words, as a table of pain, exact quote and link. Use when the user asks for customer research, pain points, objections, what people hate or wish for, audience language for copy, or evidence for a client or positioning. Uses Scrollhound."
+description: "Voice-of-customer research from Reddit: find the pains, frustrations and wants people describe about a problem, product or category, in their own words, as a table of pain, exact quote and link. Use when the user asks for customer research, pain points, objections, what people hate or wish for, the words customers use, or evidence for an idea, a product or copy. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.3.0"
+  scrollhound-version: "1.4.0"
 ---
 
 # Voice of customer from Reddit
 
-Turn Reddit discussions into a pain–quote–link table a marketer can put in front of a client or use
-to write copy. The pains and the wording live in the comments, so the threads are read in full.
+Turn Reddit discussions into a pain–quote–link table the user can decide from or write
+copy with. The pains and the wording live in the comments, so the threads are read in full.
 
 Use the **Scrollhound connector** tools when they're available (Claude, ChatGPT, Cursor and
 other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both.
@@ -59,11 +59,11 @@ total comments read.
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Each read uses the user's Scrollhound credits. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.
 
 ## Example request
 
-> What do freelancers hate about getting paid? Use r/freelance and r/smallbusiness, and give me quotes I can show a client.
+> What do freelancers hate about getting paid? Use r/freelance and r/smallbusiness, and give me quotes I can use in my copy.

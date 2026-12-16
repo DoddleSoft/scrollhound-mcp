@@ -2,7 +2,7 @@
 name: scrollhound-outlier-hunt
 description: "Outlier hunt: find the videos that got far more views than their own channel usually does, across several YouTube, TikTok or Instagram accounts, with each video's multiple of the channel median, the outliers' opening lines from their transcripts, and what they share. Use when the user asks for outliers, breakout or viral videos in a niche, what's working for competitors or creators, video ideas to remix, or which hooks and topics beat a channel's average. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Outlier hunt: videos that beat their own channel
@@ -24,16 +24,18 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 ## Steps
 
 1. **Each account's last 30 videos with views.**
-   - YouTube: Connector `yt_get_channel_videos` (`ref`, `limit: 30`) · CLI
+   - YouTube: Connector `get_creator` (`who`, `platform: "youtube"`, `limit: 30`) · CLI
      `scrollhound yt channel <@handle> --limit 30`. The uploads tab can include Shorts.
-   - TikTok: `tiktok_get_user_videos` (`handle`, `limit: 30`) · `scrollhound tiktok videos <@handle> --limit 30`.
-   - Instagram: `ig_get_user_posts` (`handle`, `tab: "reels"`) · `scrollhound ig posts <@handle> --tab reels`.
+   - TikTok: Connector `get_creator` (`who`, `platform: "tiktok"`, `show: "posts"`, `limit: 30`) · CLI
+     `scrollhound tiktok videos <@handle> --limit 30`.
+   - Instagram: Connector `get_creator` (`who`, `platform: "instagram"`, `show: "reels"`, `limit: 30`) · CLI
+     `scrollhound ig posts <@handle> --tab reels --limit 30`.
    Skip pinned posts and anything under 7 days old (it hasn't finished collecting views).
 2. **Medians.** For each account, take the median views separately for short videos (under 3
    minutes) and long ones, so Shorts aren't compared with hour-long videos. Give every video its
    multiple of its own median. Work it out from the numbers you read; don't estimate.
 3. **Rank and read.** Rank every video by multiple. For the biggest outliers at 3× or more, read
-   the transcript: Connector `get_transcript` (`url`) · CLI `scrollhound transcript <video url>`.
+   the transcript: Connector `get_post` (`url`, `part: "transcript"`) · CLI `scrollhound transcript <video url>`.
    Note the opening lines word for word, and whether the video or its description says it's
    sponsored or an ad.
 
@@ -57,7 +59,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 - **Say what you read.** End with how many accounts, videos and transcripts you read, and the date
   range.
 - **Never invent.** No made-up views, multiples or quotes. If a transcript isn't available, say so.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads: 30 videos per account and
+- **Stay in scope.** Every request counts against the user's Scrollhound credits: 30 videos per account and
   transcripts for the outliers only, unless the user asks for more.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone.
 

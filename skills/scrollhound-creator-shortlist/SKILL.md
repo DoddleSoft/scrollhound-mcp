@@ -1,8 +1,8 @@
 ---
 name: scrollhound-creator-shortlist
-description: "Creator shortlist: find creators in a niche on TikTok or Instagram by account search and video search, then compare their followers, median views of recent posts, how often they post about the niche and visible sponsors, optionally with TikTok followers by country (26 reads per creator). Use when the user wants influencers or creators to work with, influencer vetting, a creator list for a campaign, or to check whether a creator's audience is in their market. Uses Scrollhound."
+description: "Creator shortlist: find creators in a niche on TikTok or Instagram by account search and video search, then compare their followers, median views of recent posts, how often they post about the niche and visible sponsors, optionally with TikTok followers by country (26 credits per creator, CLI only). Use when the user wants influencers or creators to work with, influencer vetting, a creator list for a campaign, or to check whether a creator's audience is in their market. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Creator shortlist
@@ -19,25 +19,25 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 - **The niche**, in the words creators use.
 - **The platform**: TikTok (default) or Instagram.
 - **A market**, only if the audience's country matters; that adds TikTok followers by country,
-  which **costs 26 reads per creator**. Ask before running it on more than three creators.
+  which **costs 26 credits per creator** and needs the CLI. Ask before running it on more than three creators.
 
 ## Steps
 
 1. **Find candidates two ways.**
-   - By name or keyword: Connector `find_accounts` (`q`, `platform`) · CLI
+   - By name or keyword: Connector `get_creator` (`who`, `platform`, `show: "matches"`) · CLI
      `scrollhound find accounts "<niche>" --platform tiktok`.
-   - By what performs: Connector `tiktok_search` (`q`) or `ig_search` (`q`, `within: "month"`) ·
-     CLI `scrollhound tiktok search "<niche>"`, `scrollhound ig search "<niche>" --within month`.
+   - By what performs: Connector `search_mentions` (`q`, `platforms: ["tiktok"]` or
+     `["instagram"]`, `within: "month"`) · CLI `scrollhound tiktok search "<niche>"`, `scrollhound ig search "<niche>" --within month`.
      Take the creators behind the most viewed recent videos.
    Pick the 5 who appear to post about the niche most often.
 2. **Read each profile and their last 10 posts.**
-   - TikTok: `tiktok_get_user` and `tiktok_get_user_videos` (`limit: 10`) · CLI
+   - TikTok: Connector `get_creator` (`who`, `platform: "tiktok"`, `limit: 10`) · CLI
      `scrollhound tiktok user <@handle>`, `scrollhound tiktok videos <@handle> --limit 10`.
-   - Instagram: `ig_get_user` and `ig_get_user_posts` (`limit: 12`) · CLI
+   - Instagram: Connector `get_creator` (`who`, `platform: "instagram"`, `limit: 12`) · CLI
      `scrollhound ig user <@handle>`, `scrollhound ig posts <@handle> --limit 12`.
    Skip pinned posts at the top of the profile (often old) when working out the median.
-3. **Optional, TikTok only**: followers by country for the top 3. Connector `tiktok_get_user`
-   with `audience: true` · CLI `scrollhound tiktok user <@handle> --audience` (26 reads each).
+3. **Optional, TikTok only, in a terminal**: followers by country for the top 3. CLI
+   `scrollhound tiktok user <@handle> --audience` (26 credits each). The connector doesn't have it.
 
 ## What to deliver
 
@@ -57,7 +57,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

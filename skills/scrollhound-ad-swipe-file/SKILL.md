@@ -2,7 +2,7 @@
 name: scrollhound-ad-swipe-file
 description: "Ad swipe file: competitors' longest-running ads across the Meta (Facebook and Instagram), TikTok, Google and LinkedIn ad libraries, sorted by how long each has run, with the copy quoted, the landing page and links. Use when the user wants a swipe file, winning ads, ads that work, the ads a competitor keeps running, ad inspiration backed by evidence, or to know which competitor messages are proven and which are new tests. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Ad swipe file: competitors' longest-running ads
@@ -22,22 +22,22 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 
 ## Steps
 
-1. **Meta**, for each competitor: Connector `ads_search` (`platform: "meta"`, `company`) · CLI
+1. **Meta**, for each competitor: Connector `search_ads` (`library: "meta"`, `company`) · CLI
    `scrollhound ads search --platform meta --company <name>`. Without `since` it lists the ads
    running now, each with the date it started.
-2. **Google**: Connector `ads_search` (`platform: "google"`, `domain`) · CLI
+2. **Google**: Connector `search_ads` (`library: "google"`, `domain`) · CLI
    `scrollhound ads search --platform google --domain <site>`. The list shows each ad's dates but
-   no text: open the longest-running ones with `read_url` / `scrollhound ads get <ad url>`.
-3. **TikTok**: Connector `ads_search` (`platform: "tiktok"`, `company`) · CLI
+   no text: open the longest-running ones with `get_post` / `scrollhound ads get <ad url>`.
+3. **TikTok**: Connector `search_ads` (`library: "tiktok"`, `company`) · CLI
    `scrollhound ads search --platform tiktok --company <name>`.
-4. **LinkedIn**: Connector `linkedin_search_ads` (`company`) · CLI
+4. **LinkedIn**: Connector `search_ads` (`library: "linkedin"`, `company`) · CLI
    `scrollhound linkedin ads --company <name>`.
 5. **Check every match.** Each search prints which advertiser it matched (`matched "…" to …`).
    Short names often match the wrong company ("Later" matched "Buy Now Pay Later"): search again
    with the right id as `company`, or rely on the website for Google, and say so.
 6. **Days running** for each ad: from its first-shown date to its last-shown date, or to today if
    it's still running. Mark 365+, 90+, 30+ days, or new (started in the last 30 days).
-7. **Landing pages**: open the top three ads' landing pages with `read_url` when it can read them.
+7. **Landing pages**: open the top three ads' landing pages when your app can open web pages. Scrollhound doesn't read them.
 
 ## What to deliver
 
@@ -56,7 +56,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

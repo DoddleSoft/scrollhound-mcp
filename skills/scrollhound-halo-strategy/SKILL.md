@@ -2,7 +2,7 @@
 name: scrollhound-halo-strategy
 description: "Halo strategy customer research: the pains, fears and desires of a market in their own words, from buyers' subreddits and the comments under the top YouTube and TikTok videos for one keyword, with exact quotes, counts, links and buyer signals. Use when the user wants customer research before writing copy or ads, pain points, fears and desires, the Halo strategy, voice of customer across platforms, objections, or the market's own words for headlines. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Halo strategy: pains, fears and desires
@@ -24,18 +24,19 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 ## Steps
 
 1. **Find the buyers' subreddits** if none were given. A broad search finds jokes and recipes,
-   not buyers. Connector `reddit_search` (`q`, `in: "subreddits"`) · CLI
+   not buyers. Connector `get_community` (`about: "<keyword>"`) · CLI
    `scrollhound reddit search "<keyword>" --in subreddits`. Pick the 3 where people discuss buying.
-2. **The most discussed threads**: Connector `reddit_search` (`q`, `subreddit`,
-   `sort: "comments"`, `time: "year"`) · CLI
+2. **The most discussed threads**: Connector `search_mentions` (`q`, `platforms: ["reddit"]`,
+   `subreddit`, `within: "year"`, `limit: 50`) · CLI
    `scrollhound reddit search "<keyword>" --sub <name> --sort comments --time year`. Read the 4
-   most discussed with up to 200 comments: `reddit_get_post` / `scrollhound reddit post <url> --comments 200`.
+   most discussed with up to 200 comments: `get_post` (`comments: 200`) / `scrollhound reddit post <url> --comments 200`.
 3. **Buyer phrases**: search comments for "switched from", "worth it", "regret", "wish" with the
    keyword (`in: "comments"`).
-4. **YouTube**: Connector `yt_search` (`q: "<keyword> review"`, `sort: "views"`) then
-   `yt_get_comments` on the 2 most-watched · CLI `scrollhound yt search "<keyword> review" --sort views`,
+4. **YouTube**: Connector `search_mentions` (`q: "<keyword> review"`, `platforms: ["youtube"]`)
+   then `get_post` (`part: "comments"`) on the 2 most-watched · CLI `scrollhound yt search "<keyword> review" --sort views`,
    `scrollhound yt comments <url> --limit 100`.
-5. **TikTok**: Connector `tiktok_search` then `tiktok_get_comments` on the 2 most-played · CLI
+5. **TikTok**: Connector `search_mentions` (`platforms: ["tiktok"]`) then `get_post`
+   (`part: "comments"`) on the 2 most-played · CLI
    `scrollhound tiktok search "<keyword>"`.
 
 ## What to deliver
@@ -55,7 +56,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

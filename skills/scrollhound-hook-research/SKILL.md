@@ -2,7 +2,7 @@
 name: scrollhound-hook-research
 description: "Hook research: collect a creator's best-performing opening lines on X or YouTube, group them by hook type and explain what each promises. Use when the user wants hook examples, wants to write better first lines, or asks which openings work for a creator or niche. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Hook research
@@ -21,11 +21,12 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 ## Steps
 
 1. **Get the best performers.**
-   - X: Connector `x_get_user_posts` (`handle`, `sort: "top"`, `limit: 200`) · CLI
+   - X: Connector `get_creator` (`who`, `platform: "x"`, `show: "posts"`, `sort: "top"`,
+     `limit: 50`, then `cursor` for more, up to 200) · CLI
      `scrollhound x posts <@handle> --sort top --limit 200`
-   - YouTube: Connector `yt_get_channel_videos` (`ref`, `limit: 50`) · CLI
+   - YouTube: Connector `get_creator` (`who`, `platform: "youtube"`, `limit: 50`) · CLI
      `scrollhound yt channel <@handle> --limit 50`, then read the transcripts of the top 5 with
-     `get_transcript` / `scrollhound transcript <url>`
+     `get_post` (`part: "transcript"`) / `scrollhound transcript <url>`
 2. **Take the top 15 to 20** by engagement against the creator's median.
 3. **Classify each opening**: question, bold claim, number or result, story, contrarian take,
    "how to", warning, curiosity gap, or something else (name it).
@@ -45,7 +46,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

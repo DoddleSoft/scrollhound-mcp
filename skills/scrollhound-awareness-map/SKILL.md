@@ -2,7 +2,7 @@
 name: scrollhound-awareness-map
 description: "Awareness map: sort a market's current competitor ads into the five stages of awareness (unaware, problem aware, solution aware, product aware, most aware), count them, add what buyers say on Reddit, and say which stage is crowded, which is open and what to write for the open one. Use when the user asks about awareness levels, market sophistication, which angle competitors are missing, or where a market's ads are crowded. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Awareness map: which stage your market's ads are fighting over
@@ -21,9 +21,9 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 
 ## Steps
 
-1. **Read each competitor's current Meta ads**, one page each: Connector `ads_search`
-   (`platform: "meta"`, `company`, `country` if it matters) · CLI
-   `scrollhound ads search --platform meta --company <name> --since 30d`. Note how many the library
+1. **Read each competitor's current Meta ads**, one page each: Connector `search_ads`
+   (`library: "meta"`, `company`, `country` if it matters) · CLI
+   `scrollhound ads search --platform meta --company <name>`. Note how many the library
    holds against how many you read. If a competitor has none, say so.
 2. **Sort every ad into one stage**, judged by its headline and first line:
    - **Unaware:** opens on a story, a joke or the viewer's life, and doesn't name the problem.
@@ -34,8 +34,8 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
    - **Most aware:** an offer, a price, or just the product name and a button.
 3. **Count** ads per stage and per competitor. Keep repeats in the count: running one message many
    times is a sign of where the money goes. Say when one message dominates.
-4. **Read the buyers.** Connector `reddit_search` (`q`, `time: "year"`, `in: "posts"` or
-   `"comments"`) and `reddit_get_post` (`ref`, `comments: 20`) · CLI
+4. **Read the buyers.** Connector `search_mentions` (`q`, `platforms: ["reddit"]`,
+   `within: "year"`, `in: "posts"` or `"comments"`) and `get_post` (`url`, `comments: 20`) · CLI
    `scrollhound reddit search "<what buyers say>" --time year` and
    `scrollhound reddit post <url> --comments 20`. Read the two or three most relevant threads.
 
@@ -57,7 +57,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 - **Say what you read.** End with how many ads per competitor (read against held), and how many
   threads and comments.
 - **Never invent.** No made-up ads, counts or quotes.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads: one page of ads per competitor
+- **Stay in scope.** Every request counts against the user's Scrollhound credits: one page of ads per competitor
   and two or three threads, unless the user asks for more.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone.
 

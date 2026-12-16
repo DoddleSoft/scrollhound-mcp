@@ -6,7 +6,7 @@
 
 <p align="center">
   Social listening for your AI agent. Claude, ChatGPT and other AI tools read Reddit, X, YouTube, TikTok,
-  Instagram, LinkedIn, Threads, Bluesky, Facebook, Pinterest and Hacker News in full, and quote what
+  Instagram, LinkedIn, Threads, Bluesky, Facebook, Pinterest, Hacker News and more in full, and quote what
   they read with a link on every quote.
 </p>
 
@@ -19,7 +19,7 @@
 
 ---
 
-**Who it's for.** If you make, sell and market something yourself (an app, a shop, a course or a service), Scrollhound is social listening for your AI agent: it reads the comments, transcripts and ad libraries on 11 platforms in Claude, ChatGPT and other agents, and quotes every source with a link. Social media managers, agencies and creators use it too. Unlike listening dashboards and browser agents, it works inside the chat you already use, reads the whole thread, and never posts.
+**Who it's for.** If you make, sell and market something yourself (an app, a shop, a course or a service), Scrollhound is social listening for your AI agent: it reads the comments, transcripts and ad libraries on 17 platforms in Claude, ChatGPT and other agents, and quotes every source with a link. Unlike listening dashboards and browser agents, it works inside the chat you already use, reads the whole thread, and never posts.
 
 This repository holds what you need to add Scrollhound to an AI app: the connector details, the
 Claude plugin and the research skills. Scrollhound itself is a hosted service; there is no server
@@ -36,11 +36,15 @@ code to run here.
 | Instagram | Posts and Reels with transcripts, comments, a creator's posts, Reels and tagged posts, trending Reels, sounds, hashtags and search |
 | LinkedIn | Posts, profiles, company pages, post search and the Ad Library |
 | Threads | Posts, profiles and search |
-| Bluesky | Posts and profiles |
+| Bluesky | Posts, profiles and search |
 | Facebook | Public pages and groups: posts, reels, comments and transcripts, plus the Meta ad library |
 | Pinterest | Pins, boards and search |
 | Google | The Google ad library |
 | Hacker News | Stories, comment trees and search |
+| TikTok Shop | Products, and what customers wrote in their reviews |
+| GitHub, Lemmy and Rumble | Issues, posts and videos with their comments, and search |
+| Mastodon and Telegram | Posts with a hashtag, and public channels |
+| The rest of the web | Google results for news, blogs, forums and review sites: a title, a link and a short description |
 
 Accounts can also be found by name on Instagram, TikTok and X.
 
@@ -57,7 +61,7 @@ https://api.scrollhound.com/mcp
 ```
 
 Sign in with your email and a one-time code when your app asks. A new account starts with 50
-free reads that never expire, no card needed.
+free credits that never expire, no card needed.
 
 | App | How |
 | --- | --- |
@@ -118,8 +122,8 @@ present the result with quotes and links. They work with the connector or with t
 
 ## Pricing
 
-50 free reads that never expire, no card. After that, 500 reads cost $10, paid once, or a monthly plan
-from $19 adds daily tracking. See [scrollhound.com/pricing](https://scrollhound.com/pricing/).
+50 free credits that never expire, no card. After that, 500 credits cost $10, paid once, or a plan starts
+at $29 a month for 750 credits and 5 names checked every day. Prices include any tax. See [scrollhound.com/pricing](https://scrollhound.com/pricing/).
 
 ## Privacy and support
 

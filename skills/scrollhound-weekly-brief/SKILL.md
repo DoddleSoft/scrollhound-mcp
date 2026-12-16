@@ -2,7 +2,7 @@
 name: scrollhound-weekly-brief
 description: "Weekly niche brief: what a niche talked about in the past 7 days on Reddit, X and YouTube, with the top threads, posts and videos and a link on every point. Use when the user asks what's happening in their niche, for a weekly or Monday briefing, trend or topic ideas for the week, or to set up a recurring research task. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Weekly niche brief
@@ -21,14 +21,16 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 ## Steps
 
 1. **Reddit**: the top posts of the week in each subreddit.
-   - Connector: `reddit_list_posts` with `subreddit`, `sort: "top"`, `time: "week"`
+   - Connector: `get_community` with `name`, `posts: "top"`, `within: "week"`
    - CLI: `scrollhound reddit posts <name> --sort top --time week`
 2. **X**: the most liked posts on the topic from the past 7 days.
-   - Connector: `x_search_posts` with `q`, `since: "7d"`, `min_likes: 50`, `sort: "top"`
+   - Connector: `search_mentions` with `q` (add `min_faves:50` to it), `platforms: ["x"]`,
+     `within: "week"`
    - CLI: `scrollhound x search "<topic>" --since 7d --min-likes 50 --sort top`
-3. **YouTube**: the most viewed new videos.
-   - Connector: `yt_search` with `q`, `since: "7d"`, `sort: "views"`
-   - CLI: `scrollhound yt search "<topic>" --since 7d --sort views`
+3. **YouTube**: new videos about the topic, then weigh them by views. (Sorting by views pulls in
+   unrelated viral Shorts.)
+   - Connector: `search_mentions` with `q`, `platforms: ["youtube"]`, `within: "week"`
+   - CLI: `scrollhound yt search "<topic>" --since 7d`
 4. **Open the two biggest discussions** (Reddit post with comments, or X replies) to see what
    people are actually saying, not just the headlines.
 
@@ -51,11 +53,11 @@ AI app.
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.
 
 ## Example request
 
-> Give me this week's brief on creator economy news: r/NewTubers and r/socialmedia, plus X and YouTube.
+> Give me this week's brief on selling handmade goods online: r/EtsySellers and r/smallbusiness, plus X and YouTube.

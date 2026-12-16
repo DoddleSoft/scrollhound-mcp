@@ -2,7 +2,7 @@
 name: scrollhound-trending-in-my-niche
 description: "Trending in my niche: what's trending on TikTok, Instagram Reels and YouTube Shorts this week, filtered to the user's niche, plus a hashtag search, with the hooks from the top videos' transcripts and ideas to post. Use when the user asks what's trending or going viral in their niche, which formats, sounds or hashtags are working on short-form video, or wants video ideas for this week. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Trending in my niche
@@ -22,18 +22,18 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 
 ## Steps
 
-1. **Trending feeds**: Connector `get_trending` with `platform: "tiktok"` (and `region`), then
+1. **Trending feeds**: Connector `trending_topics` with `platform: "tiktok"` (and `place`), then
    `"instagram"` and `"youtube"` · CLI `scrollhound trending --platform tiktok --region <country>`,
    `scrollhound trending --platform instagram`, `scrollhound trending --platform youtube`. Keep
    only videos that are really about the niche, and count how many of the trending videos were.
-2. **Search the niche**: Connector `tiktok_search` (`q`, or `hashtag`) and `ig_search` (`q` with
-   `within: "week"`, or `hashtag`) · CLI `scrollhound tiktok search "<niche>"`,
+2. **Search the niche**: Connector `search_mentions` (`q`, as words or a `#hashtag`,
+   `platforms: ["tiktok", "instagram"]`, `within: "week"`) · CLI `scrollhound tiktok search "<niche>"`,
    `scrollhound tiktok search --hashtag <tag>`, `scrollhound ig search "<niche>" --within week`,
    `scrollhound ig search --hashtag <tag>`. Keep videos from the last 7 days.
-3. **Read the transcripts** of the 5 most viewed videos that fit: Connector `get_transcript`
-   (`url`) · CLI `scrollhound transcript <video url>`. If a transcript is in another language or
+3. **Read the transcripts** of the 5 most viewed videos that fit: Connector `get_post`
+   (`url`, `part: "transcript"`) · CLI `scrollhound transcript <video url>`. If a transcript is in another language or
    caught background audio instead of speech, say so and use the caption's first line.
-4. **Optional**: when the same sound keeps coming up, read it (`read_url` / `scrollhound read`
+4. **Optional**: when the same sound keeps coming up, read it (`get_post` / `scrollhound read`
    with the tiktok.com/music/… or instagram.com/reels/audio/… link) to see the videos using it.
 
 ## What to deliver
@@ -52,7 +52,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

@@ -2,7 +2,7 @@
 name: scrollhound-comment-mining
 description: "Mine a comment section for content: the questions people ask, objections, praise and exact phrases worth reusing, from the comments under a YouTube video, TikTok, Instagram Reel, Reddit thread or X post. Use when the user shares a post or video and wants content ideas, FAQ topics, hooks, objections or audience language from its comments. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Mine the comments
@@ -21,18 +21,22 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 ## Steps
 
 1. **Read the comments**, by platform:
-   - YouTube: top 100 comments. Connector `yt_get_comments` (`ref`, `limit: 100`) · CLI
+   - YouTube: top 100 comments. Connector `get_post` (`url`, `part: "comments"`,
+     `comments: 100`) · CLI
      `scrollhound yt comments <video> --limit 100`
-   - TikTok: up to 100 comments. Connector `tiktok_get_comments` (`ref`) · CLI
+   - TikTok: up to 100 comments. Connector `get_post` (`url`, `part: "comments"`,
+     `comments: 100`) · CLI
      `scrollhound tiktok comments <video> --limit 100`
-   - Instagram: the 60 newest comments. Connector `ig_get_comments` (`ref`) · CLI
+   - Instagram: the 60 newest comments. Connector `get_post` (`url`,
+     `part: "comments"`, `comments: 60`) · CLI
      `scrollhound ig comments <post> --limit 60`
-   - Reddit: the post with up to 300 comments. Connector `reddit_get_post` (`ref`, `comments: 300`)
+   - Reddit: the post with up to 300 comments. Connector `get_post` (`url`, `comments: 300`)
      · CLI `scrollhound reddit post <url> --comments 300`
-   - X: the top 100 replies. Connector `x_get_replies` (`ref`, `sort: "top"`, `limit: 100`) · CLI
+   - X: the top 100 replies. Connector `get_post` (`url`, `part: "comments"`,
+     `sort: "top"`, `comments: 100`) · CLI
      `scrollhound x replies <post> --sort top --limit 100`
 2. **With a focus**, keep only the comments that speak to it (YouTube can filter at the source:
-   `search` / `--search "<word>"`).
+   `containing` / `--search "<word>"`).
 3. **Sort what you read** into questions, objections and complaints, praise and requests, and
    phrases that are vivid enough to reuse.
 
@@ -54,7 +58,7 @@ Close with what you read (for example "top 100 of 2,300 comments on one YouTube 
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

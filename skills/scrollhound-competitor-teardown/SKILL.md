@@ -2,7 +2,7 @@
 name: scrollhound-competitor-teardown
 description: "Competitor YouTube channel teardown: list a channel's recent uploads, find the videos that beat its usual views, read their transcripts and break down topics, titles, hooks and structure. Use when the user names a competitor or creator on YouTube and asks why their videos work, what topics break out, or what to learn from their channel. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Competitor channel teardown
@@ -21,12 +21,12 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 ## Steps
 
 1. **List the recent uploads** with views, likes and comments (up to 50).
-   - Connector: `yt_get_channel_videos` with `ref` and `limit: 50`
+   - Connector: `get_creator` with `who`, `platform: "youtube"` and `limit: 50`
    - CLI: `scrollhound yt channel <@handle> --limit 50`
 2. **Work out the median views** of what you listed, and mark each video's views as a multiple of
    it. Pick the top videos by that multiple.
 3. **Read their transcripts** word for word.
-   - Connector: `get_transcript` with the video `url`
+   - Connector: `get_post` with the video `url` and `part: "transcript"`
    - CLI: `scrollhound transcript <video url>`
 4. **Compare.** Topic, title pattern, the first 30 seconds (the hook and the promise), structure
    and length, and the call to action.
@@ -48,7 +48,7 @@ Close with the number of uploads listed and transcripts read.
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

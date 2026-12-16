@@ -2,7 +2,7 @@
 name: scrollhound-short-form-teardown
 description: "Short-form video teardown for TikTok and Instagram Reels: list a creator's recent videos with plays, find the ones that beat their median, read the transcripts and break down hook, structure, length and call to action. Use when the user asks why a creator's TikToks or Reels go viral, wants short-form hooks, or wants to model a creator's format. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.4.0"
+  scrollhound-version: "1.6.0"
 ---
 
 # Short-form video teardown
@@ -22,13 +22,13 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
 ## Steps
 
 1. **List recent videos** with plays.
-   - TikTok: Connector `tiktok_get_user_videos` (`handle`, `limit: 30`) · CLI
+   - TikTok: Connector `get_creator` (`who`, `platform: "tiktok"`, `show: "posts"`, `limit: 30`) · CLI
      `scrollhound tiktok videos <@handle> --limit 30`
-   - Instagram: Connector `ig_get_user_posts` (`handle`, `limit: 36`) · CLI
+   - Instagram: Connector `get_creator` (`who`, `platform: "instagram"`, `show: "posts"`, `limit: 36`) · CLI
      `scrollhound ig posts <@handle> --limit 36`
    Skip pinned videos (they're listed first and skew the numbers).
 2. **Compute the median plays** and rank videos by their multiple of it. Pick the top ones.
-3. **Read their transcripts.** Connector `get_transcript` (`url`) · CLI
+3. **Read their transcripts.** Connector `get_post` (`url`, `part: "transcript"`) · CLI
    `scrollhound transcript <video url>`. If a transcript says it's pending, try again in about a
    minute.
 4. **Break each one down**: the first line (hook type and what it promises), structure, length,
@@ -50,7 +50,7 @@ other AI apps), or the **`scrollhound` CLI** in a terminal. Each step names both
   read, and the date range. If a thread was cut off (`shown N of M comments`), say so.
 - **Never invent.** No made-up quotes, numbers or trends. If what you read doesn't support a
   point, say that instead.
-- **Stay in scope.** Every request counts against the user's Scrollhound reads. Stick to the amounts in these
+- **Stay in scope.** Every request counts against the user's Scrollhound credits. Stick to the amounts in these
   steps unless the user asks for more, and re-use what you already read in this conversation.
 - **Read only.** Scrollhound never posts, likes, follows or messages anyone. If the user wants to
   reply or post, write the draft for them to publish themselves.

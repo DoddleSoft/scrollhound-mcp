@@ -1,8 +1,8 @@
 {
   "name": "scrollhound",
   "displayName": "Scrollhound",
-  "version": "1.6.0",
-  "description": "Social listening for your AI agent: read Reddit threads, comment sections, X, LinkedIn, Threads, Bluesky and Facebook posts, Pinterest pins, ad libraries, and YouTube, TikTok and Instagram transcripts and more in full, with a link on every quote. Includes skills for finding people who ask for what you sell, voice of customer, comment mining, competitor and short-form teardowns, hooks, LinkedIn, weekly briefs, subreddit checks, brand mentions, trends in a niche, competitor ads, creator shortlists, ad swipe files, the Halo strategy, monthly messages reviews, outlier hunts and awareness maps. Read-only.",
+  "version": "1.6.1",
+  "description": "Social listening for one-person businesses. Find customer questions, compare competitors and track brand mentions with links to the original public conversations.",
   "author": {
     "name": "Scrollhound",
     "email": "hello@scrollhound.com",
@@ -12,16 +12,11 @@
   "repository": "https://github.com/DoddleSoft/scrollhound-mcp",
   "license": "MIT",
   "keywords": [
-    "social-research",
-    "reddit",
-    "youtube",
-    "tiktok",
-    "instagram",
-    "linkedin",
-    "x",
-    "twitter",
-    "transcripts",
     "social-listening",
+    "customer-research",
+    "brand-monitoring",
+    "competitor-analysis",
+    "voice-of-customer",
     "marketing"
   ],
   "icon": "./assets/logo.png",

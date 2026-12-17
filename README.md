@@ -5,9 +5,8 @@
 <h1 align="center">Scrollhound</h1>
 
 <p align="center">
-  Social listening for your AI agent. Claude, ChatGPT and other AI tools read Reddit, X, YouTube, TikTok,
-  Instagram, LinkedIn, Threads, Bluesky, Facebook, Pinterest, Hacker News and more in full, and quote what
-  they read with a link on every quote.
+  Social listening for one-person businesses. Ask Claude or ChatGPT what buyers want,
+  why they switch and how they describe competitors. Check each quote at its source.
 </p>
 
 <p align="center">
@@ -19,11 +18,19 @@
 
 ---
 
-**Who it's for.** If you make, sell and market something yourself (an app, a shop, a course or a service), Scrollhound is social listening for your AI agent: it reads the comments, transcripts and ad libraries on 17 platforms in Claude, ChatGPT and other agents, and quotes every source with a link. Unlike listening dashboards and browser agents, it works inside the chat you already use, reads the whole thread, and never posts.
+## Start with a customer question
 
-This repository holds what you need to add Scrollhound to an AI app: the connector details, the
-Claude plugin and the research skills. Scrollhound itself is a hosted service; there is no server
-code to run here.
+> Why do people switch away from my competitor? Show me the reasons that come up more than once, with links to the original comments.
+
+Use `search_mentions` to find conversations and `get_post` to check the full context. For community
+rules and recurring topics, use `get_community`. Use `compare_topics` to compare brands. Choose
+sources such as Reddit or YouTube when the question calls for them.
+
+Scrollhound covers 17 platforms and four public ad libraries. You can search up to six sources per
+`search_mentions` call. Coverage varies by source. For example, use a public Facebook group link with
+`get_community` to see its posts.
+The Claude plugin includes the hosted connector and research skills. The skills use the connector directly.
+Scrollhound never posts, likes, follows or contacts anyone. Daily monitoring starts only on request.
 
 ## What it reads
 
@@ -31,8 +38,8 @@ code to run here.
 | --- | --- |
 | Reddit | Subreddits with their rules, posting requirements and wikis, top and new posts, post and comment search, subreddit search, and posts with their comment trees |
 | X | Posts, threads, replies, quotes, Articles, a creator's posts, mentions of an account, search and trends |
-| YouTube | Videos with full transcripts, comments, channel uploads, Shorts and Posts tabs, trending Shorts and search |
-| TikTok | Videos with transcripts, comments, a creator's videos, followers by country, trending videos, sounds, hashtags, search and the ad library |
+| YouTube | Videos with full transcripts, comments, channel uploads, Shorts, trending Shorts and search |
+| TikTok | Videos with transcripts, comments, a creator's videos, trending videos, sounds, hashtags, search and the ad library |
 | Instagram | Posts and Reels with transcripts, comments, a creator's posts, Reels and tagged posts, trending Reels, sounds, hashtags and search |
 | LinkedIn | Posts, profiles, company pages, post search and the Ad Library |
 | Threads | Posts, profiles and search |
@@ -60,13 +67,14 @@ One link works everywhere:
 https://api.scrollhound.com/mcp
 ```
 
-Sign in with your email and a one-time code when your app asks. A new account starts with 50
-free credits that never expire, no card needed.
+Sign in with Google or an email code. Ask your assistant to use `get_usage` to confirm the
+connection without spending credits. A new account starts with 50 free credits that never expire.
+No card required.
 
 | App | How |
 | --- | --- |
-| Claude (web, desktop, Cowork) | Customize → Connectors → + Add → Add custom connector, paste the link. [Steps](https://scrollhound.com/docs/mcp/claude-ai/) |
-| ChatGPT | Plugins → + → Add custom MCP server, paste the link, choose OAuth. [Steps](https://scrollhound.com/docs/mcp/chatgpt/) |
+| Claude (web, desktop, Cowork) | Open Connectors, add a custom connector and paste the server URL. [Steps](https://scrollhound.com/docs/mcp/claude-ai/) |
+| ChatGPT | Add a custom MCP server, paste the URL and choose OAuth. [Steps](https://scrollhound.com/docs/mcp/chatgpt/) |
 | Claude Code | `claude mcp add --transport http scrollhound https://api.scrollhound.com/mcp`, or install the plugin below |
 | Cursor, VS Code, Codex, Gemini CLI | [Setup guides](https://scrollhound.com/docs/) |
 | Grok, Perplexity, Le Chat, Muse, Manus, n8n | [Setup guides](https://scrollhound.com/docs/mcp/agent-apps/) |
@@ -88,8 +96,8 @@ auto-update. Or update by hand with `claude plugin update scrollhound@scrollhoun
 ## Research skills
 
 Skills teach your AI how to do a research job well: which sources to read, how much, and how to
-present the result with quotes and links. They work with the connector or with the
-[`scrollhound` CLI](https://www.npmjs.com/package/scrollhound).
+present the result with quotes and links. The skills in this repository use the Scrollhound connector.
+The separate [CLI package](https://www.npmjs.com/package/scrollhound) includes terminal instructions.
 
 | Skill | What it does |
 | --- | --- |

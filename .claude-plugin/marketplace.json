@@ -1,6 +1,6 @@
 {
   "name": "scrollhound",
-  "description": "Scrollhound for Claude Code and Cowork: the connector plus research skills.",
+  "description": "Social listening and customer research in Claude Code and Cowork.",
   "owner": {
     "name": "Scrollhound",
     "email": "hello@scrollhound.com"
@@ -9,7 +9,7 @@
     {
       "name": "scrollhound",
       "source": "./",
-      "description": "Read Reddit, X, YouTube, TikTok, Instagram, LinkedIn, Threads, Bluesky, Facebook, Pinterest, Hacker News and more in full, with sources, plus ready-made research skills."
+      "description": "Social listening for one-person businesses. Find customer questions, compare competitors and track brand mentions with links to the original public conversations."
     }
   ]
 }

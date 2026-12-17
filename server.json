@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.scrollhound/scrollhound",
   "title": "Scrollhound",
-  "description": "Social listening for your AI agent: reads comments, videos and ads, and links every quote.",
-  "version": "1.2.2",
+  "description": "Social listening for AI agents. Find customer questions and track mentions with source links.",
+  "version": "1.2.3",
   "websiteUrl": "https://scrollhound.com/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=directory-mcp-registry",
   "repository": {
     "url": "https://github.com/DoddleSoft/scrollhound-mcp",

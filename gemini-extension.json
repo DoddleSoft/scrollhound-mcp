@@ -1,0 +1,15 @@
+{
+  "name": "scrollhound",
+  "version": "1.0.0",
+  "description": "Find audience questions in YouTube comments, public GitHub issues and Hacker News stories. Check each result at its source.",
+  "mcpServers": {
+    "scrollhound": {
+      "httpUrl": "https://api.scrollhound.com/audience",
+      "includeTools": [
+        "get_post",
+        "search_mentions",
+        "trending_topics"
+      ]
+    }
+  }
+}

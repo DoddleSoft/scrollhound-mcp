@@ -18,6 +18,18 @@
 
 ---
 
+## Gemini CLI extension
+
+[Scrollhound Audience Research](https://github.com/DoddleSoft/scrollhound-mcp/releases/tag/gemini-v1.0.0) is the limited edition for Gemini CLI. Search YouTube comments, find public GitHub issues and browse Hacker News stories. Each result links to the original.
+
+```sh
+gemini extensions install https://github.com/DoddleSoft/scrollhound-mcp
+```
+
+Restart Gemini CLI and run `/mcp auth scrollhound` if prompted. Look for **Scrollhound Audience Research** on the consent screen. Start with “List five recent Ask HN stories with discussion links.” This check uses no Scrollhound credits. A nonempty page of comments or issues normally takes one credit.
+
+This extension uses `https://api.scrollhound.com/audience` and cannot post, save, track or trigger a top-up. The full connector, skills and wider source coverage described below are separate. Choose just one connection named Scrollhound.
+
 ## Start with a customer question
 
 > Why do people switch away from my competitor? Show me the reasons that come up more than once, with links to the original comments.
@@ -61,7 +73,7 @@ passwords.
 
 ## Connect it
 
-One link works everywhere:
+For the full Scrollhound service, use this address in an MCP client.
 
 ```text
 https://api.scrollhound.com/mcp

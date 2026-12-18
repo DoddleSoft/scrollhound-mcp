@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "scrollhound",
+  "version": "1.0.0",
+  "description": "Find customer questions, compare competitors and track brand mentions with links to public conversations.",
+  "author": { "name": "Doddle Software Limited", "email": "hello@scrollhound.com", "url": "https://scrollhound.com" },
+  "homepage": "https://scrollhound.com",
+  "repository": "https://github.com/DoddleSoft/scrollhound-mcp",
+  "license": "MIT",
+  "keywords": ["social-listening", "customer-research", "marketing"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": { "scrollhound": { "trust": "untrusted" } }
+    }
+  }
+}

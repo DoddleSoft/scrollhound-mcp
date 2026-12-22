@@ -20,7 +20,7 @@
 
 ## Gemini CLI extension
 
-[Scrollhound Audience Research](https://github.com/DoddleSoft/scrollhound-mcp/releases/tag/gemini-v1.0.0) is the limited edition for Gemini CLI. Search YouTube comments, find public GitHub issues and browse Hacker News stories. Each result links to the original.
+[Scrollhound Audience Research](https://github.com/DoddleSoft/scrollhound-mcp/releases/latest) is the limited edition for Gemini CLI. Search YouTube comments, find public GitHub issues and browse Hacker News stories. Each result links to the original.
 
 ```sh
 gemini extensions install https://github.com/DoddleSoft/scrollhound-mcp
@@ -38,7 +38,7 @@ Use `search_mentions` to find conversations and `get_post` to check the full con
 rules and recurring topics, use `get_community`. Use `compare_topics` to compare brands. Choose
 sources such as Reddit or YouTube when the question calls for them.
 
-Scrollhound covers 17 platforms and four public ad libraries. You can search up to six sources per
+Scrollhound covers 16 platforms and four public ad libraries. You can search up to six sources per
 `search_mentions` call. Coverage varies by source. For example, use a public Facebook group link with
 `get_community` to see its posts.
 The Claude plugin includes the hosted connector and research skills. The skills use the connector directly.
@@ -49,7 +49,6 @@ Scrollhound never posts, likes, follows or contacts anyone. Daily monitoring sta
 | Platform | What your AI gets |
 | --- | --- |
 | Reddit | Subreddits with their rules, posting requirements and wikis, top and new posts, post and comment search, subreddit search, and posts with their comment trees |
-| X | Posts, threads, replies, quotes, Articles, a creator's posts, mentions of an account, search and trends |
 | YouTube | Videos with full transcripts, comments, channel uploads, Shorts, trending Shorts and search |
 | TikTok | Videos with transcripts, comments, a creator's videos, trending videos, sounds, hashtags, search and the ad library |
 | Instagram | Posts and Reels with transcripts, comments, a creator's posts, Reels and tagged posts, trending Reels, sounds, hashtags and search |
@@ -65,7 +64,7 @@ Scrollhound never posts, likes, follows or contacts anyone. Daily monitoring sta
 | Mastodon and Telegram | Posts with a hashtag, and public channels |
 | The rest of the web | Google results for news, blogs, forums and review sites: a title, a link and a short description |
 
-Accounts can also be found by name on Instagram, TikTok and X.
+Accounts can also be found by name on Instagram and TikTok.
 
 Every item comes back with its link, so answers can be checked and cited. Scrollhound only reads:
 it never posts, likes, follows or messages anyone, and it never asks for your social media
@@ -73,7 +72,7 @@ passwords.
 
 ## Connect it
 
-For the full Scrollhound service, use this address in an MCP client.
+One link works everywhere:
 
 ```text
 https://api.scrollhound.com/mcp
@@ -123,13 +122,13 @@ The separate [CLI package](https://www.npmjs.com/package/scrollhound) includes t
 | [Monthly messages review](skills/scrollhound-messages-review/SKILL.md) | This month's objections, questions and trending angles, and what competitors' ads say now |
 | [Awareness map](skills/scrollhound-awareness-map/SKILL.md) | Competitors' ads sorted by stage of awareness: which stage is crowded and which is open |
 | [Check a subreddit before you post](skills/scrollhound-subreddit-check/SKILL.md) | The rules, posting requirements and wiki, what gets traction, and a check of your draft |
-| [Weekly niche brief](skills/scrollhound-weekly-brief/SKILL.md) | The week in a niche across Reddit, X and YouTube, with sources |
+| [Weekly niche brief](skills/scrollhound-weekly-brief/SKILL.md) | The week in a niche across Reddit and YouTube, with sources |
 | [LinkedIn teardown](skills/scrollhound-linkedin-teardown/SKILL.md) | Which posts land for a company or creator, and the ads a company runs |
 | [Creator shortlist](skills/scrollhound-creator-shortlist/SKILL.md) | Creators in a niche compared on followers, recent views and fit |
 | [Competitor channel teardown](skills/scrollhound-competitor-teardown/SKILL.md) | What a YouTube channel's breakout videos have in common |
 | [Trending in my niche](skills/scrollhound-trending-in-my-niche/SKILL.md) | What's trending on TikTok, Reels and Shorts in a niche, with the hooks |
 | [Short-form video teardown](skills/scrollhound-short-form-teardown/SKILL.md) | Hooks, structure and length of a creator's best TikToks or Reels |
-| [Hook research](skills/scrollhound-hook-research/SKILL.md) | A creator's best opening lines on X or YouTube, by hook type |
+| [Hook research](skills/scrollhound-hook-research/SKILL.md) | A creator's best opening lines on YouTube, by hook type |
 | [Outlier hunt](skills/scrollhound-outlier-hunt/SKILL.md) | The videos that beat their own channel's median, how they open, and what they share |
 
 **Install them**
@@ -142,7 +141,7 @@ The separate [CLI package](https://www.npmjs.com/package/scrollhound) includes t
 
 ## Pricing
 
-50 free credits that never expire, no card. After that, 500 credits cost $10, paid once, or a plan starts
+50 free credits that never expire, no card. For subscribers and eligible older accounts, 500 credits cost $10. Plans start
 at $29 a month for 750 credits and 5 names checked every day. Prices include any tax. See [scrollhound.com/pricing](https://scrollhound.com/pricing/).
 
 ## Privacy and support

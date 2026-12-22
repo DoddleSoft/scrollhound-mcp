@@ -2,7 +2,7 @@
 name: scrollhound-awareness-map
 description: "Awareness map: sort a market's current competitor ads into the five stages of awareness (unaware, problem aware, solution aware, product aware, most aware), count them, add what buyers say on Reddit, and say which stage is crowded, which is open and what to write for the open one. Use when the user asks about awareness levels, market sophistication, which angle competitors are missing, or where a market's ads are crowded. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.6.1"
+  scrollhound-version: "1.6.2"
 ---
 
 # Awareness map: which stage your market's ads are fighting over

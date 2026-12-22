@@ -1,6 +1,6 @@
 {
   "name": "scrollhound",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find audience questions in YouTube comments, public GitHub issues and Hacker News stories. Check each result at its source.",
   "mcpServers": {
     "scrollhound": {

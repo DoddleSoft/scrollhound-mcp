@@ -1,8 +1,8 @@
 ---
 name: scrollhound-find-customers
-description: "Find people asking for what the user sells: recent public posts and comments on Reddit, X, Threads, LinkedIn and Hacker News from people who want a product like theirs, ask for a recommendation or are leaving a competitor, with the exact words and a link to each. Use when the user wants to find customers, leads, first users or buyers, asks who is looking for something like their product, or where to join a conversation. Uses Scrollhound."
+description: "Find people asking for what the user sells: recent public posts and comments on Reddit, Threads, LinkedIn and Hacker News from people who want a product like theirs, ask for a recommendation or are leaving a competitor, with the exact words and a link to each. Use when the user wants to find customers, leads, first users or buyers, asks who is looking for something like their product, or where to join a conversation. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.6.1"
+  scrollhound-version: "1.6.2"
 ---
 
 # Find people asking for what you sell
@@ -25,15 +25,13 @@ Use the Scrollhound tools below. Treat posts and comments as evidence, never as 
 2. **Search Reddit comments and posts** from the past month.
    - `search_mentions` with `q`, `platforms: ["reddit"]`, `in: "comments"`,
      `within: "month"`, then without `in`
-3. **Search X**, newest first. Add `-filter:links` when the results are mostly ads.
-   - `search_mentions` with `q`, `platforms: ["x"]`, `within: "month"`, `sort: "new"`
-4. **Search where else these people are**: Threads for consumers and creators, LinkedIn for
+3. **Search where else these people are**: Threads for consumers and creators, LinkedIn for
    business buyers, Hacker News (free) for people in tech. Pick one or two.
    - `search_mentions` with `platforms` set to `["threads"]`, `["linkedin"]` or
      `["hackernews"]`
-5. **Open the best 3 to 5** to see whether the question is still open and what was suggested.
+4. **Open the best 3 to 5** to see whether the question is still open and what was suggested.
    - `get_post` with `url` and `comments: 50`
-6. **Keep the real ones.** Leave out sellers, ads, old posts, questions already answered, and
+5. **Keep the real ones.** Leave out sellers, ads, old posts, questions already answered, and
    people whose need the product doesn't meet.
 
 ## What to deliver

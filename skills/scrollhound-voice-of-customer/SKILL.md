@@ -2,7 +2,7 @@
 name: scrollhound-voice-of-customer
 description: "Voice-of-customer research from Reddit: find the pains, frustrations and wants people describe about a problem, product or category, in their own words, as a table of pain, exact quote and link. Use when the user asks for customer research, pain points, objections, what people hate or wish for, the words customers use, or evidence for an idea, a product or copy. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.6.1"
+  scrollhound-version: "1.6.2"
 ---
 
 # Voice of customer from Reddit

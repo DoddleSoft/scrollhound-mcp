@@ -2,7 +2,7 @@
 name: scrollhound-find-customers
 description: "Find people asking for what the user sells: recent public posts and comments on Reddit, Threads, LinkedIn and Hacker News from people who want a product like theirs, ask for a recommendation or are leaving a competitor, with the exact words and a link to each. Use when the user wants to find customers, leads, first users or buyers, asks who is looking for something like their product, or where to join a conversation. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.6.2"
+  scrollhound-version: "1.6.3"
 ---
 
 # Find people asking for what you sell

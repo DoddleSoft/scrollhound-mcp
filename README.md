@@ -36,9 +36,9 @@ This extension uses `https://api.scrollhound.com/audience` and cannot post, save
 
 Use `search_mentions` to find conversations and `get_post` to check the full context. For community
 rules and recurring topics, use `get_community`. Use `compare_topics` to compare brands. Choose
-sources such as Reddit or YouTube when the question calls for them.
+sources such as Reddit or YouTube when the question calls for them. To check whether buyers actually switched, ask for first-hand accounts on X with `search_mentions` and `platforms: ["x"]`. Check each linked post before counting it as a switch.
 
-Scrollhound covers 16 platforms and four public ad libraries. You can search up to six sources per
+The full connector covers 17 platforms, including [X](https://scrollhound.com/platforms/x/), plus four public ad libraries. You can search up to six sources per
 `search_mentions` call. Coverage varies by source. For example, use a public Facebook group link with
 `get_community` to see its posts.
 The Claude plugin includes the hosted connector and research skills. The skills use the connector directly.
@@ -49,6 +49,7 @@ Scrollhound never posts, likes, follows or contacts anyone. Daily monitoring sta
 | Platform | What your AI gets |
 | --- | --- |
 | Reddit | Subreddits with their rules, posting requirements and wikis, top and new posts, post and comment search, subreddit search, and posts with their comment trees |
+| X (Twitter) | Search public posts, check profiles and timelines, and open threads, replies and quotes |
 | YouTube | Videos with full transcripts, comments, channel uploads, Shorts, trending Shorts and search |
 | TikTok | Videos with transcripts, comments, a creator's videos, trending videos, sounds, hashtags, search and the ad library |
 | Instagram | Posts and Reels with transcripts, comments, a creator's posts, Reels and tagged posts, trending Reels, sounds, hashtags and search |

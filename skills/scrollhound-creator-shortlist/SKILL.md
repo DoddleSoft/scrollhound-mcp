@@ -2,7 +2,7 @@
 name: scrollhound-creator-shortlist
 description: "Creator shortlist: find creators in a niche on TikTok or Instagram by account search and video search, then compare their followers, median views of recent posts, how often they post about the niche and visible sponsors. Use when the user wants influencers or creators to work with, influencer vetting, a creator list for a campaign, or to compare creators covering the same topic. Uses Scrollhound."
 metadata:
-  scrollhound-version: "1.6.2"
+  scrollhound-version: "1.6.3"
 ---
 
 # Creator shortlist
